@@ -4,7 +4,7 @@
 
 Connect an agent workflow to a dedicated application inbox and read a matching incoming email.
 
-[Watch the 40-second walkthrough](assets/inboxit-agents-walkthrough.mp4) — a silent visual guide made from real demo-workspace screens. Addresses are hidden.
+[Watch the 21-second walkthrough](assets/inboxit-agents-walkthrough.mp4) — a narrated demo recorded in an isolated local sandbox, with animated callouts and sample email.
 
 ## Quickstart
 
