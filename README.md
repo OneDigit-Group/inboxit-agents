@@ -4,7 +4,7 @@
 
 Connect an agent workflow to a dedicated application inbox and read a matching incoming email.
 
-[Watch the 21-second walkthrough](assets/inboxit-agents-walkthrough.mp4) — a narrated demo recorded in an isolated local sandbox, with animated callouts and sample email.
+[Watch the 81-second product demo](assets/inboxit-agents-walkthrough.mp4) — a narrated walkthrough of creating an inbox, receiving a sample message, and using the quickstart in an isolated local sandbox. [Download captions](assets/inboxit-agents-walkthrough.srt).
 
 ## Quickstart
 

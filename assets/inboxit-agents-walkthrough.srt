@@ -1,0 +1,53 @@
+1
+00:00:00,000 --> 00:00:07,953
+Let's create an inbox for an agent with InboxIt. This walkthrough uses
+an isolated local sandbox and fictional messages.
+
+2
+00:00:08,557 --> 00:00:14,733
+Open Inboxes, then choose Create inbox to set up a dedicated destination
+for the agent's email.
+
+3
+00:00:15,058 --> 00:00:20,736
+Select Test inbox, enter a recognizable name, and create the application
+inbox.
+
+4
+00:00:21,176 --> 00:00:28,548
+Once provisioning finishes, the receiving address appears at the top.
+Your application can use this address for incoming mail.
+
+5
+00:00:28,792 --> 00:00:34,875
+Here a local sender delivers a sample task update. No message is sent to
+an external mailbox.
+
+6
+00:00:35,259 --> 00:00:42,771
+Open the conversation to read the sender, subject and message together.
+This sample inbox contains no customer data.
+
+7
+00:00:43,281 --> 00:00:50,445
+Now let's look at the GitHub quickstart. It filters messages by inbox
+and subject, then fetches the matching message.
+
+8
+00:00:50,887 --> 00:00:59,176
+By default, the example prints metadata without the email body. You can
+explicitly opt in to show text during a safe test.
+
+9
+00:00:59,780 --> 00:01:07,198
+Treat incoming email as untrusted data. Check sender details and links
+before an agent acts on a message.
+
+10
+00:01:07,802 --> 00:01:14,456
+For production, restrict the workspace key, and add durable checkpoints,
+pagination and idempotent processing.
+
+11
+00:01:15,058 --> 00:01:18,808
+Find the example and setup instructions in the Agents repository.
